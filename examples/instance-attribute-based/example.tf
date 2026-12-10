@@ -3,9 +3,9 @@ provider "aws" {
 }
 
 locals {
-  name                  = "clouddrove"
-  region                = "eu-west-1"
-  azs                   = ["${local.region}b", "${local.region}c"]
+  name                  = "ec2-autoscaling-attr-based"
+  region                = "ca-central-1"
+  azs                   = ["${local.region}a", "${local.region}b"]
   additional_cidr_block = "172.16.0.0/16"
   environment           = "test"
   label_order           = ["environment", "name"]
