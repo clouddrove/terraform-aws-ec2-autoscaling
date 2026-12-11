@@ -45,7 +45,7 @@ variable "delimiter" {
 
 variable "enabled" {
   type        = bool
-  default     = false
+  default     = true
   description = "Whether to create the resources. Set to `false` to prevent the module from creating any resources."
 }
 
